@@ -1,5 +1,10 @@
 # 🛍️ Online Shopper Purchase Prediction using Machine Learning
 
+## 📒 Google Colab Notebook
+
+You can view and run the project here:
+https://colab.research.google.com/drive/1YaFmeTqOEaBW6u1b4NtkRntgpNwyLgEW?usp=sharing
+
 ## 📌 Project Overview
 
 This project aims to predict whether an online shopper will make a purchase based on their browsing behavior. By analyzing user session data, the model helps businesses understand customer intent and improve marketing strategies.
