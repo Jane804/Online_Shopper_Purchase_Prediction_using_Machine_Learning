@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Shopper Prediction</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h2>Online Shopper Purchase Prediction</h2>
+
+    <form action="/predict" method="post">
+
+        <input type="text" name="Administrative" placeholder="Administrative" required>
+        <input type="text" name="Administrative_Duration" placeholder="Admin Duration" required>
+        <input type="text" name="Informational" placeholder="Informational" required>
+        <input type="text" name="Informational_Duration" placeholder="Info Duration" required>
+        <input type="text" name="ProductRelated" placeholder="Product Related" required>
+        <input type="text" name="ProductRelated_Duration" placeholder="Product Duration" required>
+        <input type="text" name="BounceRates" placeholder="Bounce Rates" required>
+        <input type="text" name="ExitRates" placeholder="Exit Rates" required>
+        <input type="text" name="PageValues" placeholder="Page Values" required>
+        <input type="text" name="SpecialDay" placeholder="Special Day" required>
+        <input type="text" name="Month" placeholder="Month (encoded)" required>
+        <input type="text" name="OperatingSystems" placeholder="OS" required>
+        <input type="text" name="Browser" placeholder="Browser" required>
+        <input type="text" name="Region" placeholder="Region" required>
+        <input type="text" name="TrafficType" placeholder="Traffic Type" required>
+        <input type="text" name="VisitorType" placeholder="Visitor Type (encoded)" required>
+        <input type="text" name="Weekend" placeholder="Weekend (0/1)" required>
+
+        <button type="submit">Predict</button>
+    </form>
+
+    <h3>{{ prediction_text }}</h3>
+</div>
+
+</body>
+</html>
